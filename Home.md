@@ -45,6 +45,6 @@ index.php
 `<?php include("tagns.php"); tagns("hello.tagns"); ?><helloworld>hi I am in the hello world tag</helloworld>`
 
 ## live examples
-in [my site](http://itaysharon.esy.es) I used some custom tags (<shadow>,<new>,<rainbow>) you can download this file / copy them (the .tagns files)
+in [my site](http://itaysharon.esy.es) I used some custom tags (\<shadow>,\<new>,\<rainbow>) you can download this file / copy them (the .tagns files)
 
 # enjoy creating tags!
